@@ -1,0 +1,7 @@
+# Large data: over GitHub's 100 MB limit. Download or regenerate it (see README)
+on003702/**/*.eeg
+authors_data/*.mat
+derivatives/*-raw.fif
+derivatives/*-epo.fif
+*.zip
+__pycache__/

@@ -1,0 +1,65 @@
+cue,band,window,tmin,tmax,valid_db,invalid_db,valid_minus_invalid_db,ci95_low,ci95_high,ci_excludes_0,n_valid,n_invalid,run
+avatar,alpha,cue shift,2.5,3.5,-0.125,-0.445,0.32,-0.532,1.144,False,47,50,as saved
+avatar,alpha,encoding,3.5,4.0,1.498,1.584,-0.085,-0.96,0.728,False,47,50,as saved
+avatar,alpha,maintenance,4.0,5.0,-1.232,-1.669,0.436,-0.34,1.241,False,47,50,as saved
+avatar,alpha,retrieval,5.0,6.0,0.362,0.082,0.28,-0.479,1.079,False,47,50,as saved
+avatar,theta,cue shift,2.5,3.5,-0.667,-0.861,0.194,-0.649,1.022,False,47,50,as saved
+avatar,theta,encoding,3.5,4.0,1.228,1.835,-0.607,-1.55,0.306,False,47,50,as saved
+avatar,theta,maintenance,4.0,5.0,-1.063,-1.289,0.226,-0.766,1.161,False,47,50,as saved
+avatar,theta,retrieval,5.0,6.0,0.724,0.427,0.297,-0.485,1.137,False,47,50,as saved
+stick,alpha,cue shift,2.5,3.5,-0.027,-0.936,0.909,0.03,1.823,True,50,53,as saved
+stick,alpha,encoding,3.5,4.0,1.258,1.698,-0.44,-1.337,0.455,False,50,53,as saved
+stick,alpha,maintenance,4.0,5.0,-1.52,-1.821,0.301,-0.505,1.073,False,50,53,as saved
+stick,alpha,retrieval,5.0,6.0,-0.13,-0.788,0.658,-0.141,1.438,False,50,53,as saved
+stick,theta,cue shift,2.5,3.5,-0.412,-0.841,0.429,-0.548,1.354,False,50,53,as saved
+stick,theta,encoding,3.5,4.0,1.903,2.434,-0.531,-1.431,0.329,False,50,53,as saved
+stick,theta,maintenance,4.0,5.0,-0.914,-0.903,-0.011,-0.816,0.814,False,50,53,as saved
+stick,theta,retrieval,5.0,6.0,0.257,-0.061,0.317,-0.527,1.189,False,50,53,as saved
+avatar,alpha,cue shift,2.5,3.5,-0.147,-0.361,0.214,-0.608,0.955,False,51,53,also remove IC8
+avatar,alpha,encoding,3.5,4.0,1.454,1.736,-0.282,-1.062,0.491,False,51,53,also remove IC8
+avatar,alpha,maintenance,4.0,5.0,-1.188,-1.591,0.403,-0.351,1.101,False,51,53,also remove IC8
+avatar,alpha,retrieval,5.0,6.0,0.298,0.179,0.119,-0.602,0.8,False,51,53,also remove IC8
+avatar,theta,cue shift,2.5,3.5,-0.604,-0.719,0.115,-0.687,0.884,False,51,53,also remove IC8
+avatar,theta,encoding,3.5,4.0,1.265,1.932,-0.666,-1.575,0.159,False,51,53,also remove IC8
+avatar,theta,maintenance,4.0,5.0,-0.986,-1.184,0.198,-0.703,0.999,False,51,53,also remove IC8
+avatar,theta,retrieval,5.0,6.0,0.808,0.525,0.282,-0.511,1.007,False,51,53,also remove IC8
+stick,alpha,cue shift,2.5,3.5,-0.046,-0.937,0.891,0.037,1.712,True,50,53,also remove IC8
+stick,alpha,encoding,3.5,4.0,1.247,1.688,-0.441,-1.398,0.417,False,50,53,also remove IC8
+stick,alpha,maintenance,4.0,5.0,-1.527,-1.823,0.296,-0.499,1.04,False,50,53,also remove IC8
+stick,alpha,retrieval,5.0,6.0,-0.141,-0.787,0.646,-0.111,1.347,False,50,53,also remove IC8
+stick,theta,cue shift,2.5,3.5,-0.433,-0.845,0.412,-0.549,1.363,False,50,53,also remove IC8
+stick,theta,encoding,3.5,4.0,1.886,2.425,-0.54,-1.363,0.304,False,50,53,also remove IC8
+stick,theta,maintenance,4.0,5.0,-0.931,-0.915,-0.016,-0.794,0.824,False,50,53,also remove IC8
+stick,theta,retrieval,5.0,6.0,0.239,-0.068,0.307,-0.505,1.184,False,50,53,also remove IC8
+avatar,alpha,cue shift,2.5,3.5,-0.044,-0.264,0.22,-0.609,1.014,False,47,50,also remove IC3
+avatar,alpha,encoding,3.5,4.0,1.801,1.751,0.05,-0.794,0.856,False,47,50,also remove IC3
+avatar,alpha,maintenance,4.0,5.0,-0.86,-1.438,0.578,-0.176,1.313,False,47,50,also remove IC3
+avatar,alpha,retrieval,5.0,6.0,0.531,0.208,0.323,-0.392,1.063,False,47,50,also remove IC3
+avatar,theta,cue shift,2.5,3.5,-0.423,-0.792,0.369,-0.493,1.264,False,47,50,also remove IC3
+avatar,theta,encoding,3.5,4.0,1.326,1.849,-0.523,-1.479,0.438,False,47,50,also remove IC3
+avatar,theta,maintenance,4.0,5.0,-0.847,-1.153,0.306,-0.612,1.241,False,47,50,also remove IC3
+avatar,theta,retrieval,5.0,6.0,0.85,0.38,0.47,-0.28,1.347,False,47,50,also remove IC3
+stick,alpha,cue shift,2.5,3.5,0.17,-0.823,0.993,0.037,1.95,True,50,53,also remove IC3
+stick,alpha,encoding,3.5,4.0,1.314,1.739,-0.425,-1.256,0.457,False,50,53,also remove IC3
+stick,alpha,maintenance,4.0,5.0,-1.214,-1.59,0.376,-0.416,1.125,False,50,53,also remove IC3
+stick,alpha,retrieval,5.0,6.0,0.012,-0.69,0.703,-0.089,1.489,False,50,53,also remove IC3
+stick,theta,cue shift,2.5,3.5,-0.303,-0.857,0.554,-0.414,1.54,False,50,53,also remove IC3
+stick,theta,encoding,3.5,4.0,1.81,2.208,-0.398,-1.229,0.46,False,50,53,also remove IC3
+stick,theta,maintenance,4.0,5.0,-0.913,-0.884,-0.029,-0.819,0.783,False,50,53,also remove IC3
+stick,theta,retrieval,5.0,6.0,0.334,-0.084,0.417,-0.42,1.281,False,50,53,also remove IC3
+avatar,alpha,cue shift,2.5,3.5,-0.037,-0.176,0.139,-0.607,0.805,False,51,53,also remove IC3 + IC8
+avatar,alpha,encoding,3.5,4.0,1.794,1.902,-0.108,-0.895,0.694,False,51,53,also remove IC3 + IC8
+avatar,alpha,maintenance,4.0,5.0,-0.779,-1.329,0.551,-0.159,1.233,False,51,53,also remove IC3 + IC8
+avatar,alpha,retrieval,5.0,6.0,0.51,0.328,0.182,-0.466,0.826,False,51,53,also remove IC3 + IC8
+avatar,theta,cue shift,2.5,3.5,-0.367,-0.659,0.292,-0.529,1.088,False,51,53,also remove IC3 + IC8
+avatar,theta,encoding,3.5,4.0,1.41,1.901,-0.491,-1.415,0.333,False,51,53,also remove IC3 + IC8
+avatar,theta,maintenance,4.0,5.0,-0.759,-1.053,0.293,-0.584,1.077,False,51,53,also remove IC3 + IC8
+avatar,theta,retrieval,5.0,6.0,0.928,0.458,0.47,-0.305,1.205,False,51,53,also remove IC3 + IC8
+stick,alpha,cue shift,2.5,3.5,0.15,-0.824,0.974,0.048,1.891,True,50,53,also remove IC3 + IC8
+stick,alpha,encoding,3.5,4.0,1.303,1.73,-0.428,-1.273,0.347,False,50,53,also remove IC3 + IC8
+stick,alpha,maintenance,4.0,5.0,-1.221,-1.592,0.37,-0.398,1.174,False,50,53,also remove IC3 + IC8
+stick,alpha,retrieval,5.0,6.0,0.001,-0.689,0.69,-0.07,1.44,False,50,53,also remove IC3 + IC8
+stick,theta,cue shift,2.5,3.5,-0.324,-0.862,0.538,-0.483,1.47,False,50,53,also remove IC3 + IC8
+stick,theta,encoding,3.5,4.0,1.792,2.199,-0.407,-1.246,0.459,False,50,53,also remove IC3 + IC8
+stick,theta,maintenance,4.0,5.0,-0.93,-0.896,-0.034,-0.815,0.821,False,50,53,also remove IC3 + IC8
+stick,theta,retrieval,5.0,6.0,0.316,-0.091,0.407,-0.389,1.29,False,50,53,also remove IC3 + IC8

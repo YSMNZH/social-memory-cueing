@@ -1,0 +1,66 @@
+{
+  "subject": "01",
+  "n_epochs": {
+    "avatar/valid": 47,
+    "avatar/invalid": 50,
+    "stick/valid": 50,
+    "stick/invalid": 53
+  },
+  "method": "Morlet (MNE), power averaged over trials, then dB",
+  "freqs_hz": [
+    2,
+    30
+  ],
+  "n_cycles": 3,
+  "step_s": 0.05,
+  "baseline_s": [
+    -0.5,
+    -0.1
+  ],
+  "bands_hz": {
+    "alpha": [
+      8,
+      12
+    ],
+    "theta": [
+      3,
+      7
+    ]
+  },
+  "windows_s": {
+    "cue shift": [
+      2.5,
+      3.5
+    ],
+    "encoding": [
+      3.5,
+      4.0
+    ],
+    "maintenance": [
+      4.0,
+      5.0
+    ],
+    "retrieval": [
+      5.0,
+      6.0
+    ]
+  },
+  "roi": [
+    "CP1",
+    "P3",
+    "P1",
+    "Pz",
+    "P2",
+    "PO5",
+    "PO3",
+    "POz",
+    "PO4",
+    "PO6",
+    "O1",
+    "Oz",
+    "O2"
+  ],
+  "bootstrap_samples": 2000,
+  "bootstrap_seed": 97,
+  "mne_version": "1.12.1"
+}

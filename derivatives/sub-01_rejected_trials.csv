@@ -1,0 +1,11 @@
+subject,trial_id,cue_sample,main_condition,cue,validity,location_correct,status_correct,condition
+sub-01,113,782831,3,avatar,valid,1,1,avatar/valid
+sub-01,115,792620,4,avatar,invalid,1,0,avatar/invalid
+sub-01,116,797589,4,avatar,invalid,1,1,avatar/invalid
+sub-01,120,817532,3,avatar,valid,1,0,avatar/valid
+sub-01,131,872681,4,avatar,invalid,1,0,avatar/invalid
+sub-01,134,887151,3,avatar,valid,1,1,avatar/valid
+sub-01,136,897020,3,avatar,valid,1,0,avatar/valid
+sub-01,151,974437,4,avatar,invalid,1,0,avatar/invalid
+sub-01,164,1039201,4,avatar,invalid,1,1,avatar/invalid
+sub-01,194,1189900,3,avatar,valid,1,0,avatar/valid

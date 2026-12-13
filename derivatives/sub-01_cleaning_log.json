@@ -1,0 +1,501 @@
+{
+  "subject": "01",
+  "flat_channels": [],
+  "dropped_channels": [
+    "M1",
+    "M2",
+    "EOG",
+    "BIP1",
+    "BIP2",
+    "BIP3",
+    "BIP4",
+    "BIP5",
+    "BIP6",
+    "BIP7",
+    "BIP8",
+    "BIP9",
+    "BIP10",
+    "BIP11",
+    "BIP12",
+    "BIP13",
+    "BIP14",
+    "BIP15",
+    "BIP16",
+    "BIP17",
+    "BIP18",
+    "BIP19",
+    "BIP20",
+    "BIP21",
+    "BIP22",
+    "BIP23",
+    "BIP24"
+  ],
+  "kept_flat_reference": [],
+  "n_channels_after_drop": 61,
+  "montage": "colin27_1005",
+  "channels_without_position": [],
+  "task_segments_s": [
+    [
+      0.0,
+      1282.3
+    ],
+    [
+      1542.4,
+      2695.1
+    ]
+  ],
+  "seconds_used": 2434.9,
+  "seconds_total": 2843.4,
+  "bad_channels": [],
+  "bad_channel_reasons": {},
+  "ica_fit_minutes": 8.9,
+  "ica": {
+    "method": "infomax",
+    "n_components": 60,
+    "n_removed": 24,
+    "removed": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      30,
+      32,
+      34
+    ],
+    "threshold": 0.8,
+    "remove_categories": [
+      "eye blink",
+      "muscle artifact",
+      "heart beat",
+      "channel noise"
+    ],
+    "components": [
+      {
+        "component": 0,
+        "label": "eye blink",
+        "probability": 0.986,
+        "removed": true
+      },
+      {
+        "component": 1,
+        "label": "eye blink",
+        "probability": 0.996,
+        "removed": true
+      },
+      {
+        "component": 2,
+        "label": "muscle artifact",
+        "probability": 0.838,
+        "removed": true
+      },
+      {
+        "component": 3,
+        "label": "brain",
+        "probability": 0.48,
+        "removed": false
+      },
+      {
+        "component": 4,
+        "label": "muscle artifact",
+        "probability": 0.946,
+        "removed": true
+      },
+      {
+        "component": 5,
+        "label": "muscle artifact",
+        "probability": 0.965,
+        "removed": true
+      },
+      {
+        "component": 6,
+        "label": "muscle artifact",
+        "probability": 1.0,
+        "removed": true
+      },
+      {
+        "component": 7,
+        "label": "muscle artifact",
+        "probability": 0.996,
+        "removed": true
+      },
+      {
+        "component": 8,
+        "label": "muscle artifact",
+        "probability": 0.654,
+        "removed": false
+      },
+      {
+        "component": 9,
+        "label": "muscle artifact",
+        "probability": 0.995,
+        "removed": true
+      },
+      {
+        "component": 10,
+        "label": "muscle artifact",
+        "probability": 0.931,
+        "removed": true
+      },
+      {
+        "component": 11,
+        "label": "muscle artifact",
+        "probability": 0.909,
+        "removed": true
+      },
+      {
+        "component": 12,
+        "label": "eye blink",
+        "probability": 0.824,
+        "removed": true
+      },
+      {
+        "component": 13,
+        "label": "brain",
+        "probability": 0.97,
+        "removed": false
+      },
+      {
+        "component": 14,
+        "label": "brain",
+        "probability": 0.613,
+        "removed": false
+      },
+      {
+        "component": 15,
+        "label": "brain",
+        "probability": 0.908,
+        "removed": false
+      },
+      {
+        "component": 16,
+        "label": "muscle artifact",
+        "probability": 0.994,
+        "removed": true
+      },
+      {
+        "component": 17,
+        "label": "brain",
+        "probability": 0.984,
+        "removed": false
+      },
+      {
+        "component": 18,
+        "label": "muscle artifact",
+        "probability": 0.996,
+        "removed": true
+      },
+      {
+        "component": 19,
+        "label": "muscle artifact",
+        "probability": 0.932,
+        "removed": true
+      },
+      {
+        "component": 20,
+        "label": "brain",
+        "probability": 0.524,
+        "removed": false
+      },
+      {
+        "component": 21,
+        "label": "muscle artifact",
+        "probability": 0.899,
+        "removed": true
+      },
+      {
+        "component": 22,
+        "label": "muscle artifact",
+        "probability": 0.998,
+        "removed": true
+      },
+      {
+        "component": 23,
+        "label": "eye blink",
+        "probability": 0.82,
+        "removed": true
+      },
+      {
+        "component": 24,
+        "label": "muscle artifact",
+        "probability": 0.984,
+        "removed": true
+      },
+      {
+        "component": 25,
+        "label": "muscle artifact",
+        "probability": 0.924,
+        "removed": true
+      },
+      {
+        "component": 26,
+        "label": "muscle artifact",
+        "probability": 0.991,
+        "removed": true
+      },
+      {
+        "component": 27,
+        "label": "muscle artifact",
+        "probability": 0.466,
+        "removed": false
+      },
+      {
+        "component": 28,
+        "label": "muscle artifact",
+        "probability": 0.996,
+        "removed": true
+      },
+      {
+        "component": 29,
+        "label": "brain",
+        "probability": 0.99,
+        "removed": false
+      },
+      {
+        "component": 30,
+        "label": "muscle artifact",
+        "probability": 0.914,
+        "removed": true
+      },
+      {
+        "component": 31,
+        "label": "brain",
+        "probability": 0.983,
+        "removed": false
+      },
+      {
+        "component": 32,
+        "label": "muscle artifact",
+        "probability": 0.915,
+        "removed": true
+      },
+      {
+        "component": 33,
+        "label": "muscle artifact",
+        "probability": 0.363,
+        "removed": false
+      },
+      {
+        "component": 34,
+        "label": "muscle artifact",
+        "probability": 0.867,
+        "removed": true
+      },
+      {
+        "component": 35,
+        "label": "other",
+        "probability": 0.871,
+        "removed": false
+      },
+      {
+        "component": 36,
+        "label": "other",
+        "probability": 0.598,
+        "removed": false
+      },
+      {
+        "component": 37,
+        "label": "brain",
+        "probability": 0.585,
+        "removed": false
+      },
+      {
+        "component": 38,
+        "label": "other",
+        "probability": 0.472,
+        "removed": false
+      },
+      {
+        "component": 39,
+        "label": "brain",
+        "probability": 0.547,
+        "removed": false
+      },
+      {
+        "component": 40,
+        "label": "other",
+        "probability": 0.514,
+        "removed": false
+      },
+      {
+        "component": 41,
+        "label": "other",
+        "probability": 0.497,
+        "removed": false
+      },
+      {
+        "component": 42,
+        "label": "channel noise",
+        "probability": 0.782,
+        "removed": false
+      },
+      {
+        "component": 43,
+        "label": "brain",
+        "probability": 0.451,
+        "removed": false
+      },
+      {
+        "component": 44,
+        "label": "brain",
+        "probability": 0.556,
+        "removed": false
+      },
+      {
+        "component": 45,
+        "label": "brain",
+        "probability": 0.758,
+        "removed": false
+      },
+      {
+        "component": 46,
+        "label": "other",
+        "probability": 0.498,
+        "removed": false
+      },
+      {
+        "component": 47,
+        "label": "other",
+        "probability": 0.69,
+        "removed": false
+      },
+      {
+        "component": 48,
+        "label": "other",
+        "probability": 0.615,
+        "removed": false
+      },
+      {
+        "component": 49,
+        "label": "other",
+        "probability": 0.898,
+        "removed": false
+      },
+      {
+        "component": 50,
+        "label": "other",
+        "probability": 0.774,
+        "removed": false
+      },
+      {
+        "component": 51,
+        "label": "channel noise",
+        "probability": 0.677,
+        "removed": false
+      },
+      {
+        "component": 52,
+        "label": "brain",
+        "probability": 0.435,
+        "removed": false
+      },
+      {
+        "component": 53,
+        "label": "other",
+        "probability": 0.501,
+        "removed": false
+      },
+      {
+        "component": 54,
+        "label": "other",
+        "probability": 0.568,
+        "removed": false
+      },
+      {
+        "component": 55,
+        "label": "brain",
+        "probability": 0.564,
+        "removed": false
+      },
+      {
+        "component": 56,
+        "label": "brain",
+        "probability": 0.741,
+        "removed": false
+      },
+      {
+        "component": 57,
+        "label": "other",
+        "probability": 0.773,
+        "removed": false
+      },
+      {
+        "component": 58,
+        "label": "other",
+        "probability": 0.724,
+        "removed": false
+      },
+      {
+        "component": 59,
+        "label": "brain",
+        "probability": 0.799,
+        "removed": false
+      }
+    ]
+  },
+  "settings": {
+    "SUBJECT": "01",
+    "TASK": "SocialMemoryCuing",
+    "ALWAYS_DROP": [
+      "M1",
+      "M2"
+    ],
+    "DROP_PREFIXES": [
+      "EOG",
+      "BIP"
+    ],
+    "FLAT_STD_UV": 0.01,
+    "ONLINE_REF": "CPz",
+    "MONTAGE": "standard_1005",
+    "ANALYSIS_BAND": [
+      0.5,
+      40.0
+    ],
+    "ICA_BAND": [
+      1.0,
+      100.0
+    ],
+    "LINE_FREQ": 50.0,
+    "BREAK_GAP_S": 30.0,
+    "TASK_PAD_S": 5.0,
+    "PYPREP_DEVIATION_Z": 5.0,
+    "PYPREP_HF_Z": 5.0,
+    "PYPREP_CORR_THRESHOLD": 0.4,
+    "PYPREP_CORR_FRAC_BAD": 0.05,
+    "MAX_BAD_CHANNELS": 5,
+    "ICA_METHOD": "infomax",
+    "ICA_DECIM": 10,
+    "ICA_REJECT_UV": 400,
+    "ICA_SEED": 97,
+    "ICLABEL_REMOVE": [
+      "eye blink",
+      "muscle artifact",
+      "heart beat",
+      "channel noise"
+    ],
+    "ICLABEL_THRESHOLD": 0.8,
+    "EXPECTED_COMPONENTS": [
+      2,
+      23
+    ]
+  },
+  "final_n_channels": 61,
+  "sfreq": 500.0,
+  "n_annotations": 2216
+}

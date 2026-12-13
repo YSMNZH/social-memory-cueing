@@ -1,0 +1,11 @@
+# Python 3.10 or newer.  python -m pip install -r requirements.txt
+mne>=1.11
+numpy
+scipy
+pandas
+matplotlib
+h5io              # saves the time-frequency averages
+# only for 01_preprocessing.py and quality_control/verify_preprocessing.py
+pyprep
+mne-icalabel
+onnxruntime

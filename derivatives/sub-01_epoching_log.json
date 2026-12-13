@@ -1,0 +1,35 @@
+{
+    "subject": "sub-01",
+    "sampling_frequency": 500.0,
+    "n_channels": 61,
+    "epoch_tmin": -1.5,
+    "epoch_tmax": 7.0,
+    "baseline": null,
+    "original_avatar_trials": 113,
+    "original_stick_trials": 119,
+    "selected_trials": 224,
+    "matched_trials": 224,
+    "location_incorrect_excluded": 14,
+    "location_correct_trials": 210,
+    "epochs_before_rejection": 210,
+    "rejection_method": "peak-to-peak amplitude",
+    "rejection_threshold_uV": 250,
+    "threshold_status": "provisional",
+    "epochs_rejected": 10,
+    "rejection_rate_percent": 4.761904761904762,
+    "final_epochs": 200,
+    "condition_counts_before_rejection": {
+        "avatar/invalid": 55,
+        "stick/invalid": 53,
+        "avatar/valid": 52,
+        "stick/valid": 50
+    },
+    "final_condition_counts": {
+        "stick/invalid": 53,
+        "stick/valid": 50,
+        "avatar/invalid": 50,
+        "avatar/valid": 47
+    },
+    "overlaps_with_next_selected_trial": 0,
+    "quality_control_note": "Intermittent high amplitudes at C6 and neighbouring electrodes, particularly during the avatar block."
+}

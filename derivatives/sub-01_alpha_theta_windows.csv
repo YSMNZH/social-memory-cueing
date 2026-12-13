@@ -1,0 +1,17 @@
+cue,band,window,tmin,tmax,valid_db,invalid_db,valid_minus_invalid_db,ci95_low,ci95_high,ci_excludes_0,n_valid,n_invalid
+avatar,alpha,cue shift,2.5,3.5,-0.125,-0.445,0.32,-0.569,1.143,False,47,50
+avatar,alpha,encoding,3.5,4.0,1.498,1.584,-0.085,-0.963,0.726,False,47,50
+avatar,alpha,maintenance,4.0,5.0,-1.232,-1.669,0.436,-0.384,1.228,False,47,50
+avatar,alpha,retrieval,5.0,6.0,0.362,0.082,0.28,-0.542,1.049,False,47,50
+avatar,theta,cue shift,2.5,3.5,-0.667,-0.861,0.194,-0.701,1.007,False,47,50
+avatar,theta,encoding,3.5,4.0,1.228,1.835,-0.607,-1.578,0.316,False,47,50
+avatar,theta,maintenance,4.0,5.0,-1.063,-1.289,0.226,-0.73,1.124,False,47,50
+avatar,theta,retrieval,5.0,6.0,0.724,0.427,0.297,-0.553,1.108,False,47,50
+stick,alpha,cue shift,2.5,3.5,-0.027,-0.936,0.909,0.017,1.784,True,50,53
+stick,alpha,encoding,3.5,4.0,1.258,1.698,-0.44,-1.329,0.424,False,50,53
+stick,alpha,maintenance,4.0,5.0,-1.52,-1.821,0.301,-0.454,1.085,False,50,53
+stick,alpha,retrieval,5.0,6.0,-0.13,-0.788,0.658,-0.068,1.428,False,50,53
+stick,theta,cue shift,2.5,3.5,-0.412,-0.841,0.429,-0.514,1.353,False,50,53
+stick,theta,encoding,3.5,4.0,1.903,2.434,-0.531,-1.404,0.33,False,50,53
+stick,theta,maintenance,4.0,5.0,-0.914,-0.903,-0.011,-0.817,0.791,False,50,53
+stick,theta,retrieval,5.0,6.0,0.257,-0.061,0.317,-0.539,1.16,False,50,53
